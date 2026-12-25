@@ -3,18 +3,18 @@ import type { PortfolioData, ResumeFocus, ResumeFocusConfig } from "./types";
 export const portfolioData: PortfolioData = {
   name: "Al Neville Hall",
   alias: "Player ANH",
-  role: "Business Systems Analyst & Systems Automation Specialist",
+  role: "Full-Stack Developer & Business Systems Analyst",
   tagline: "I build business systems that reduce manual work and help companies scale.",
   positioning:
     "I help businesses replace manual processes with automated systems, dashboards, internal tools, and workflows that improve visibility, reduce inefficiency, and support scalable growth.",
-  location: "Kingston, Jamaica",
+  location: "Remote",
   phone: "876-478-3893",
   email: "alnevillehall@gmail.com",
   availability: "Open to remote, hybrid, and on-site opportunities",
   avatar: "/assets/headshot.png",
   quest: "Building the operating layer for smarter, healthier, more scalable businesses.",
   summary:
-    "Hi, I'm Al Neville Hall — a Business Systems Analyst and Systems Automation Specialist based in Kingston, Jamaica. I design and build internal tools, workflow automations, dashboards, and operational systems that help businesses reduce manual work, improve visibility, and scale more efficiently.",
+    "I build dispatch, inventory and point-of-sale software with TypeScript, React, Next.js and PostgreSQL. My background in field service and restaurant operations helps me design for the exceptions teams handle every day.",
   skillsIntro:
     "Core competencies spanning business analysis, systems development, automation, and growth strategy — applied across service, real estate, healthcare, and operations-heavy environments.",
   resumeIntro:
@@ -252,20 +252,17 @@ export const portfolioData: PortfolioData = {
   ],
   resume: {
     headline:
-      "Business Systems Analyst and Systems Automation Specialist with hands-on experience designing and building operational systems, workflow automations, dashboards, and internal tools for service-based, real estate, healthcare, appliance, and small-business environments. Skilled in gathering requirements, mapping processes, improving workflows, and translating business needs into practical systems using Next.js, PostgreSQL, automation tools, and business software. Also brings business development experience from helping scale operations to JMD $8M+ monthly revenue through product expansion, marketing strategy, distribution growth, partnerships, and operational improvement.",
+      "Full-stack developer and business systems analyst with experience delivering 20+ web and automation projects. I build dispatch, inventory and point-of-sale systems with TypeScript, React, Next.js and PostgreSQL. My background includes field service, food operations and business development.",
     experience: [
       {
         role: "Business Systems Analyst / Systems Automation Specialist",
         company: "Delta Appliances",
         location: "Kingston, Jamaica",
-        dates: "Jan 2025 – Present",
+        dates: "Jan – Oct 2026",
         points: [
-          "Designing and building a full operational management system to automate customer records, service jobs, appliance repair workflows, inventory tracking, invoices, technician activity, reporting, and marketing follow-up.",
-          "Gather business requirements from daily operations and translate manual processes into structured workflows, dashboards, user flows, and data models.",
-          "Build core system functionality using Next.js and PostgreSQL to centralize business information and reduce dependence on scattered manual records.",
-          "Create workflows for tracking customers, appliances, repair status, parts, service requests, payments, inventory, invoices, and operational reports.",
-          "Improve visibility into revenue, expenses, cash flow, job status, and business performance through reporting and financial tracking systems.",
-          "Identify bottlenecks, duplicated work, and loss points, then design controls and automation flows to improve accountability."
+          "Mapped service intake, dispatch and technician visits into a shared job record for office and field teams.",
+          "Connected customer history, parts, quotations and invoices using Next.js and PostgreSQL.",
+          "Separated job completion from payment status so staff could identify prepaid work and outstanding balances independently."
         ]
       },
       {
@@ -283,35 +280,31 @@ export const portfolioData: PortfolioData = {
         ]
       },
       {
-        role: "Systems Automation & Front-End Developer",
+        role: "Developer & Automation Specialist",
         company: "Trexiti / Freelance",
         location: "Remote",
         dates: "2019 – Present",
         points: [
           "Delivered 20+ automation, web development, and digital systems projects.",
-          "Built web applications, business websites, dashboards, landing pages, and internal tools.",
+          "Built and tested ServiceTech scheduling rules to prevent overlapping appointments for a technician while allowing parallel work across the team.",
+          "Built a restaurant point-of-sale system that keeps order entry and kitchen tickets available on the local network during internet outages.",
           "Worked directly with clients to gather requirements, define scope, map workflows, explain technical options, and deliver practical business solutions.",
           "Created systems for real estate management, appliance operations, telemedicine workflows, marketing funnels, reporting, and customer engagement.",
-          "Used React, Next.js, Tailwind CSS, PostgreSQL, automation tools, and API integrations."
+          "Used TypeScript, React, Next.js, Tailwind CSS, PostgreSQL, automation tools and API integrations."
         ]
       }
     ],
     education: [
       {
         degree: "Associate Degree in Natural Sciences",
-        school: "Institution — to be confirmed",
-        dates: "Completed"
+        school: "Montego Bay Community College",
+        dates: "2010 – 2012"
       },
       {
         degree:
-          "Coursework toward Bachelor's Degree in Actuarial Science; additional studies in Marketing Management",
+          "Coursework in Actuarial Science and Marketing Management",
         school: "University of the West Indies, Mona Campus",
         dates: "2012 – 2016"
-      },
-      {
-        degree: "Entrepreneurship Certificates",
-        school: "Business ownership, growth, and commercial development training",
-        dates: "Issuer and dates — to be confirmed"
       }
     ],
     achievements: [

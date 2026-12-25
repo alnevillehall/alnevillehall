@@ -1,105 +1,38 @@
 # Al Neville Hall
 
-**Business Systems Analyst & Systems Automation Specialist**  
-Kingston, Jamaica · Open to remote, hybrid, and on-site opportunities
+**Full-stack developer & business systems analyst** · Open to remote roles
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alnevillehall/)
-[![Email](https://img.shields.io/badge/Email-alnevillehall@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alnevillehall@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alnevillehall)
+[**Download CV (PDF)**](https://github.com/alnevillehall/alnevillehall/raw/main/resume.pdf) · [Portfolio](https://alnevillehall.vercel.app) · [LinkedIn](https://www.linkedin.com/in/alnevillehall/) · [Email](mailto:alnevillehall@gmail.com)
 
----
+I build software for dispatchers, technicians and restaurant teams. My background in field service and food operations shapes the questions I ask before writing code. Can two technicians take the same time slot? What happens to a kitchen order when the internet drops?
 
-## About me
+I work mainly with **TypeScript, React, Next.js, Node.js and PostgreSQL**.
 
-I help businesses replace manual processes with **automated systems, dashboards, internal tools, and workflows** that improve visibility, reduce inefficiency, and support scalable growth.
+## Code to explore
 
-My work sits at the intersection of **business strategy and technology**: I gather requirements, map processes, and translate operational needs into practical systems using Next.js, PostgreSQL, React, and automation platforms.
+| Project | What to look for | Links |
+| --- | --- | --- |
+| [**KBI**](https://github.com/alnevillehall/kbi) · Food delivery | One signup API handles customers, restaurants and drivers. A request ID protects against duplicate writes on retry. | [API](https://github.com/alnevillehall/kbi/blob/main/app/api/interest/route.ts) · [Demo](https://kbi-three.vercel.app) |
+| [**Go Bjoun**](https://github.com/alnevillehall/caribabe) · Travel | A MapLibre map connects filters and saved places to 160 destinations across Jamaica. | [Map](https://github.com/alnevillehall/caribabe/blob/main/app/components/DiscoveryMap.tsx) · [Demo](https://caribabe.vercel.app) |
+| [**Bloom Shipping**](https://github.com/alnevillehall/jasmine) · Logistics | A React prototype separates public tracking, account approval and shipment management. | [Routes](https://github.com/alnevillehall/jasmine/blob/main/src/App.tsx) · [Demo](https://jasmine-henna.vercel.app) |
 
-Previously, I helped scale business operations to approximately **JMD $8M+ monthly revenue** through growth strategy, distribution, and operational improvement.
+[**Engineering note · What if a signup succeeds but the response never arrives?**](https://github.com/alnevillehall/alnevillehall/blob/main/notes/signup-retries.md)
 
----
+## Business systems I've built
 
-## What I bring
+**Delta Appliances · Service operations**  
+I connected customer history, technician schedules, parts and invoices. Tracking payment and job completion separately lets the office find prepaid jobs awaiting service and finished jobs awaiting payment.
 
-| Area | Focus |
-|------|--------|
-| **Business Systems** | Requirements gathering, process mapping, workflow design, SOP development |
-| **Automation** | Zapier, Make, Microsoft Power Automate, CRM & follow-up workflows |
-| **Internal Tools** | Dashboards, portals, and operational systems with Next.js, React, PostgreSQL |
-| **Operations** | Service management, job tracking, inventory, reporting, and financial visibility |
-| **Growth** | Business development, client follow-up systems, marketing & retention workflows |
+**ServiceTech · Scheduling**  
+I built and tested a scheduling rule that lets different technicians work in parallel while rejecting overlapping assignments for the same person.
 
----
+**Trexiti POS · Restaurant operations**  
+I designed order entry and kitchen tickets to keep working on the local network during internet outages. A local four-terminal test covered **1,000 orders** and exercised recovery after restarts and duplicate events.
 
-## Experience highlights
+## Experience
 
-**Business Systems Analyst / Systems Automation Specialist** · Delta Appliances · *Jan 2025 – Present*  
-Designing and building a full operational management system for appliance service — customer records, repair jobs, inventory, invoicing, technician workflows, and reporting.
+- **Trexiti / Freelance** · Developer & automation specialist · 2019–present. Delivered 20+ web and automation projects.
+- **Delta Appliances** · Business systems analyst & automation specialist · Jan–Oct 2026.
+- **NJAS Foods Ltd** · Director of growth & strategy · 2018–2023. Built distribution and sales processes across two parishes.
 
-**Director of Growth & Strategy** · NJAS Foods Ltd · *2018 – 2023*  
-Scaled operations to ~JMD $8M+ monthly revenue; expanded into health & wellness; built distribution, partnerships, and sales processes.
-
-**Systems Automation & Front-End Developer** · Trexiti / Freelance · *2019 – Present*  
-Delivered 20+ automation, web, and digital systems projects for service-based businesses, real estate, healthcare, and entrepreneurs.
-
----
-
-## Featured projects
-
-- **Delta Appliances Operational Management System** — End-to-end service operations platform (Next.js, PostgreSQL, React)
-- **Clarke & Waugh Ltd Real Estate Management System** — Property, client, listing, and workflow management
-- **Telemedicine Application** — Patient onboarding, appointments, and provider coordination workflows
-
----
-
-## Core skills
-
-**Business:** Requirements gathering · Process mapping · Workflow analysis · Stakeholder communication · Business process improvement  
-
-**Technology:** Next.js · React · JavaScript · PostgreSQL · API integrations · Git  
-
-**Automation & tools:** Zapier · Make · Power Automate · Airtable · Google Sheets · QuickBooks · HubSpot  
-
----
-
-## Education
-
-- **University of the West Indies, Mona Campus** — Coursework toward Bachelor's Degree in Actuarial Science; additional studies in Marketing Management *(2012 – 2016)*
-- **Associate Degree in Natural Sciences**
-- **Entrepreneurship certificates** — Business ownership, growth, and commercial development
-
----
-
-## Contact
-
-| | |
-|---|---|
-| **Email** | [alnevillehall@gmail.com](mailto:alnevillehall@gmail.com) |
-| **Phone** | 876-478-3893 |
-| **LinkedIn** | [linkedin.com/in/alnevillehall](https://www.linkedin.com/in/alnevillehall/) |
-| **GitHub** | [github.com/alnevillehall](https://github.com/alnevillehall) |
-
----
-
-## Portfolio site (this repo)
-
-This repository includes my portfolio website, built with **Next.js**, **React**, and **TypeScript**.
-
-```bash
-npm install
-npm run dev
-```
-
-Then open [http://localhost:3000](http://localhost:3000).
-
-**Resume pages**
-
-| Version | URL |
-|---------|-----|
-| Full resume | `/resume` |
-| Business development focus | `/resume?focus=bd` |
-| Business systems focus | `/resume?focus=systems` |
-
-Use **Print / Save as PDF** on any resume page to download a copy.
-
-Content is managed in `src/lib/data.ts`.
+[Portfolio setup and source guide](https://github.com/alnevillehall/alnevillehall/blob/main/DEVELOPMENT.md)

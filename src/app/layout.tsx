@@ -9,14 +9,15 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Al Neville Hall | Player Portfolio",
+  title: "Al Neville Hall | Full-Stack Developer & Business Systems Analyst",
   description:
-    "Al Neville Hall — Business Systems Analyst and Systems Automation Specialist in Kingston, Jamaica. Internal tools, workflow automation, dashboards, and operational systems.",
+    "Al Neville Hall — Full-stack developer and business systems analyst building dispatch, inventory and point-of-sale software with TypeScript, React, Next.js and PostgreSQL.",
   keywords: [
     "Al Neville Hall",
-    "Business Systems Analyst Jamaica",
-    "Systems Automation Specialist Jamaica",
-    "Next.js Developer Jamaica"
+    "Business Systems Analyst",
+    "Full-Stack Developer",
+    "Next.js",
+    "TypeScript"
   ]
 };
 
