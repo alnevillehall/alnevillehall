@@ -1,3 +1,5 @@
+<img align="right" width="104" height="104" alt="Al Neville Hall" src="https://raw.githubusercontent.com/alnevillehall/alnevillehall/main/public/assets/headshot.png" />
+
 # Al Neville Hall
 
 **Full-stack developer & business systems analyst** · Open to remote roles
